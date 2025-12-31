@@ -1,0 +1,7 @@
+Sample Question Paper
+Subject: Mathematics
+Mid-Term Exam
+
+1. Solve for x: 2x + 5 = 15
+2. Calculate the area of a circle with radius 5cm.
+3. Define Pythagorean theorem.

@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-gray-800 bg-[#f4f6f9];
+    /* Light gray background */
+    font-family: 'Open Sans', sans-serif;
+    /* Or Roboto, as per image */
+  }
+}
+
+@layer components {
+
+  /* Smart School Specific Utilities */
+  .card-header {
+    @apply bg-white border-b border-gray-100 px-4 py-3 flex items-center justify-between;
+  }
+
+  .card-title {
+    @apply text-base font-semibold text-gray-700;
+  }
+
+  .widget-card {
+    @apply bg-white rounded shadow-sm border border-gray-100 h-full;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #2f353a;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 3px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #777;
+  }
+}

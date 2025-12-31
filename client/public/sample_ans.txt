@@ -1,0 +1,7 @@
+Sample Answer Sheet
+Student Name: John Doe
+Subject: Mathematics
+
+1. 2x + 5 = 15 => 2x = 10 => x = 5
+2. Area = pi * r^2 = 3.14 * 25 = 78.5 cm^2
+3. a^2 + b^2 = c^2
